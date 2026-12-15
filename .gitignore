@@ -1,0 +1,6 @@
+.DS_Store
+._*
+*.bak
+*.log
+opencore-*.txt
+config.plist.before-*
