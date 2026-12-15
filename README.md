@@ -16,7 +16,7 @@
 | **独显 (dGPU)** | NVIDIA GeForce RTX 4060 Laptop GPU (8GB) — 配合 `nullmoth/nvidia-macos-driver` v3.4.1 |
 | **核显 (iGPU)** | AMD Radeon 780M (RDNA 3) — 未驱动（走独显直连） |
 | **屏幕** | 2560 × 1600 HiDPI @ 240Hz / 60Hz (eDP 内屏) |
-| **Wi-Fi / 蓝牙** | Intel 无线网卡 (`ForbiddenItlwm` 0.7.0 + `IntelBluetoothFirmware` 2.5.0 + `BlueToolFixup` + `BTLEAdvFixup`) |
+| **Wi-Fi / 蓝牙** | **Intel Wi-Fi 6E AX210** (`ForbiddenItlwm` 0.7.0 + `IntelBluetoothFirmware` 2.5.0 + `BlueToolFixup` + `BTLEAdvFixup`) |
 | **有线网卡** | Realtek RTL8111 (`RealtekRTL8111` 2.4.2) |
 | **声卡 / 麦克风** | Conexant 内置音频（扬声器 & 麦克风正常） |
 | **触控板 / 键盘** | VoodooI2C + VoodooI2CHID / VoodooPS2Controller |
@@ -38,7 +38,7 @@
 ### ❌ 已知限制 / 不支持
 - **核显 Radeon 780M**：RDNA 3 核显暂无稳定日用驱动（需在 BIOS 保持独显直连模式）
 - **真 S3 睡眠 / S4 深度休眠**：AMD 8845H 主板为 S0ix 架构，点击睡眠仅息屏待机（风扇仍转，按键秒亮）；**装入背包前务必彻底关机**，不要合盖直接塞包里
-- **Apple Watch 自动解锁**：Intel 网卡 + `ForbiddenItlwm` 当前尚未完整支持 Apple Watch 测距握手
+- **Apple Watch 自动解锁**：Intel AX210 + `ForbiddenItlwm` 当前尚未完整支持 Apple Watch 测距握手
 - **部分高刷合成开销**：240Hz 下运行台前调度或重度毛玻璃网页时，`WindowServer` CPU 占用偏高（建议用 AltTab 替代台前调度，离电时可切 60Hz）
 
 ---
